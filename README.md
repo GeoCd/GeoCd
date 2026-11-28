@@ -1,6 +1,6 @@
 # Hey, I'm Jorge 👋
 
-Mechatronics Engineering graduate from IPN (UPIITA), based in Mexico City. I build things that sit at the intersection of hardware, software. Interested in IoT systems, embedded firmware, data pipelines and AI agents. I'm drawn to problems where you have to understand the full stack to solve them well.
+Mechatronics Engineering graduate from IPN (UPIITA), based in Mexico City. I build things that sit at the intersection of hardware and software. Interested in areas such as DevOps, IoT systems and embedded firmware. I'm drawn to problems where you have to understand the full stack to solve them well.
 
 Currently looking for my first industry role in IA development or DevOps.
 
@@ -11,13 +11,16 @@ https://geocd.github.io/GeoCd.portfolio.io/
 
 ## 🔭 What I'm working on
 
-- [ ] **Open Weather Platform**: distributed IoT weather platform with ESP32 sensor nodes, MQTT pipeline, time series forecasting and open data integration. Currently on development of the server side.
-- [ ] **Iris Project**: a local AI assistant running on a resource-constrained SBCs. Iris project aims to develop a framework for LLM tool accessibility.
-- [ ] **ALISKRON Website**: Create the foundations of ALISKRON community project, for me and collaborators to develop tools and show our work.
-- [X] **ML Forecasting Models**: A upgrade for my weather forecasting model for any state in Mexico. 
-- [X] Creating my user-friendly portfolio in Github Pages.
-- [X] Mantaining my kaggle weather dataset: https://www.kaggle.com/datasets/jorgeaconde/historical-weather-in-mexico
+- [ ] **Open Weather Platform**: distributed IoT weather platform with ESP32 sensor nodes, MQTT pipeline, time series forecasting and open data integration. Stopped de development, until better infrastructure is being created to hold the whole pipeline.
+- [ ] **Iris Project**: a local AI assistant running on a resource-constrained SBCs. **Currently in ACTIVE DEVELOPMENT, researching the possibility of the simulation of brain areas.**
+- [ ] **Alfeia Website**: Rebranding of the previous Aliskron Website. The name emphasizes the idea of the community projects website.
 
+
+## 🔭 What I've completed
+- [X] **ML Forecasting Models**: A upgrade for my weather forecasting model for any state in Mexico. **Currently in maintenance phase, still being updated monthly**
+- [X] Creating my user-friendly portfolio in Github Pages.
+- [X] Mantaining my kaggle weather dataset: https://www.kaggle.com/datasets/jorgeaconde/historical-weather-in-mexico.
+- [X] Created my own self-hosted infra for remote and local development.
 ---
 
 ## 🛠️ Tech Stack
@@ -81,9 +84,12 @@ https://geocd.github.io/GeoCd.portfolio.io/
 ## 🌱 Currently learning
 
 - **Networking** - TCP/IP, DNS, port forwarding, Ethernet on hands-on level (David Bombal course)
-- **Docker/Kubernetes** - Intermediate level
-- **AWS/EKS** 
-- Russian/Portuguese (slowly but seriously)
+- **GCP**
+- **Advanced Linux Systems**
+- **IaC** - Platforms and frameworks to speed up my DevOps work.
+- **Infrastructure Designing** - Learning better practices to enforce my DevOps knowledge.
+- **CI/CD** - Better practices and self-hosted techniques. 
+- Russian/Japanese (slowly but seriously)
 
 ---
 
