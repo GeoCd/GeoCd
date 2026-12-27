@@ -25,7 +25,7 @@ I work from the cloud down to the circuit. I build and operate cloud infrastruct
  
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| [**Self-hosted platform**](https://aliskron.com) | Raspberry Pi 5 serving multiple services on isolated subdomains, deployed from CI over a private network | Docker, Ansible, GitHub Actions, Nginx, Cloudflare Tunnel, Tailscale | 🟢 Live |
+| **Self-hosted platform** | Raspberry Pi 5 serving multiple services on isolated subdomains, deployed from CI over a private network | Docker, Ansible, GitHub Actions, Nginx, Cloudflare Tunnel, Tailscale | 🟢 Live |
 | **Iris** | Local AI assistant for resource-constrained SBCs, currently researching brain-area simulation | Python, SBCs, local inference | 🔵 Active |
 | [**Weather data pipeline**](https://github.com/GeoCd/automated-weather-data-pipeline) | Automated scraping, cleaning and forecasting for Mexican weather stations, with a [public dataset](https://www.kaggle.com/datasets/jorgeaconde/historical-weather-in-mexico) | Python, GitHub Actions, TensorFlow, Kaggle | 🟢 Maintained |
 | [**Theophrastus**](https://github.com/GeoCd/WeatherAdvisorAgent) | Multi-agent weather and environmental risk advisor. Offline until it can run on more capable, hardened infrastructure | Python, Google ADK, Docker | ⏸️ Stopped |
